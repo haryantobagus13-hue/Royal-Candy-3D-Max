@@ -1,23 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#171b22"/>
-      <stop offset="100%" stop-color="#0b0d11"/>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#6b1d62" />
+      <stop offset="55%" stop-color="#360d42" />
+      <stop offset="100%" stop-color="#1a062b" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe799" />
+      <stop offset="45%" stop-color="#f2b844" />
+      <stop offset="100%" stop-color="#b87618" />
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f2d59b"/>
-      <stop offset="50%" stop-color="#c9a25e"/>
-      <stop offset="100%" stop-color="#8c6932"/>
-    </linearGradient>
+    <radialGradient id="ruby" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ff6b8b" />
+      <stop offset="45%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#7c0a2c" />
+    </radialGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <g transform="translate(256, 256)">
-    <polygon points="0,-138 122,-68 0,2 -122,-68" fill="url(#gold)"/>
-    <polygon points="-122,-68 0,2 0,48 -122,-22" fill="#8b6b37"/>
-    <polygon points="122,-68 0,2 0,48 122,-22" fill="#5e4621"/>
-    <polygon points="0,-6 102,51 0,108 -102,51" fill="#232934" stroke="url(#gold)" stroke-width="5"/>
-    <polygon points="-102,51 0,108 0,148 -102,91" fill="#171b22"/>
-    <polygon points="102,51 0,108 0,148 102,91" fill="#0f1217"/>
-    <circle cx="0" cy="-68" r="14" fill="#11141a" opacity="0.45"/>
-  </g>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" stroke="url(#gold)" stroke-width="5" />
+  <path d="M64 102 C64 102 24 76 24 50 C24 37 34 29 45 29 C53 29 60 34 64 41 C68 34 75 29 83 29 C94 29 104 37 104 50 C104 76 64 102 64 102 Z" fill="url(#ruby)" stroke="url(#gold)" stroke-width="3" />
+  <path d="M36 48 Q45 36 56 44 Q46 47 36 48 Z" fill="#ffd2dc" opacity="0.7" />
+  <path d="M27 64 Q64 82 101 55 Q97 67 64 86 Q34 75 27 64 Z" fill="url(#gold)" />
+  <path d="M46 31 L50 18 L59 25 L64 14 L69 25 L78 18 L82 31 Z" fill="url(#gold)" stroke="#6e4208" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="64" cy="24" r="2.6" fill="#ff3366" />
+  <circle cx="53" cy="26" r="1.9" fill="#22c55e" />
+  <circle cx="75" cy="26" r="1.9" fill="#3b82f6" />
+  <circle cx="28" cy="36" r="3" fill="#ffffff" opacity="0.9" />
+  <circle cx="100" cy="38" r="2.4" fill="#ffe799" opacity="0.9" />
 </svg>

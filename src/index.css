@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Fredoka", "Plus Jakarta Sans", system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
@@ -16,8 +16,8 @@
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #0d0f13;
-    color: #f4f1ea;
+    background-color: #210b33;
+    color: #fff8ef;
     font-family: var(--font-sans);
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior: none;
@@ -28,17 +28,62 @@
   }
 
   button:focus-visible {
-    outline: 2px solid #d4af63;
+    outline: 2px solid #f5c451;
     outline-offset: 2px;
   }
+}
+
+.font-display {
+  font-family: var(--font-display);
 }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
-.font-display {
-  font-family: var(--font-display);
+.text-stroke-gold {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px #3a1034;
+  text-shadow: 0 3px 0 #260824;
+}
+
+.candy-surface {
+  background: linear-gradient(180deg, rgba(64, 24, 72, 0.94) 0%, rgba(36, 13, 45, 0.96) 100%);
+  border: 1.5px solid rgba(244, 194, 77, 0.42);
+  box-shadow: 0 12px 32px rgba(18, 4, 24, 0.48), inset 0 1px 0 rgba(255, 245, 224, 0.16);
+}
+
+.candy-cta-gold {
+  background: linear-gradient(180deg, #ffe285 0%, #f4b639 55%, #d68a18 100%);
+  color: #361026;
+  border: 2px solid #fff3c4;
+  box-shadow: 0 6px 0 #8c4d08, 0 14px 28px rgba(24, 6, 30, 0.45);
+}
+
+.candy-cta-gold:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.candy-cta-gold:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 3px 0 #8c4d08, 0 6px 16px rgba(24, 6, 30, 0.4);
+}
+
+.candy-cta-berry {
+  background: linear-gradient(180deg, #742c6b 0%, #4c1747 100%);
+  color: #fff8ef;
+  border: 1.5px solid rgba(244, 194, 77, 0.5);
+  box-shadow: 0 4px 0 #2b0b29, 0 10px 20px rgba(18, 4, 24, 0.35);
+}
+
+.candy-cta-berry:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.candy-cta-berry:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #2b0b29;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -50,77 +95,47 @@
   scrollbar-width: none;
 }
 
-/* Custom refined range slider */
-input[type="range"].aurea-slider {
-  -webkit-appearance: none;
-  appearance: none;
-  height: 2px;
-  background: rgba(244, 241, 234, 0.22);
-  border-radius: 9999px;
-  outline: none;
-}
-
-input[type="range"].aurea-slider::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: #d4af63;
-  border: 2px solid #0d0f13;
-  cursor: pointer;
-}
-
-input[type="range"].aurea-slider::-moz-range-thumb {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: #d4af63;
-  border: 2px solid #0d0f13;
-  cursor: pointer;
-}
-
-@keyframes floatFadeUp {
+@keyframes candyCalloutPop {
   0% {
     opacity: 0;
-    transform: translate(-50%, 10px) scale(0.95);
+    transform: translate(-50%, 16px) scale(0.72);
   }
-  20% {
+  18% {
     opacity: 1;
-    transform: translate(-50%, -2px) scale(1);
+    transform: translate(-50%, -6px) scale(1.08);
   }
-  80% {
+  72% {
     opacity: 1;
-    transform: translate(-50%, -18px) scale(1);
+    transform: translate(-50%, -20px) scale(1);
   }
   100% {
     opacity: 0;
-    transform: translate(-50%, -32px) scale(0.98);
+    transform: translate(-50%, -38px) scale(0.95);
   }
 }
 
-.animate-float-feedback {
-  animation: floatFadeUp 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+.animate-candy-callout {
+  animation: candyCalloutPop 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-@keyframes slideDockIn {
+@keyframes modalRise {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(18px) scale(0.96);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(0) scale(1);
   }
 }
 
-.animate-dock-in {
-  animation: slideDockIn 0.26s cubic-bezier(0.16, 1, 0.3, 1) both;
+.animate-modal-rise {
+  animation: modalRise 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-float-feedback,
-  .animate-dock-in {
+  .animate-candy-callout,
+  .animate-modal-rise {
     animation: none;
   }
 }
