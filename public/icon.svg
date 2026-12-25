@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171b22"/>
+      <stop offset="100%" stop-color="#0b0d11"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2d59b"/>
+      <stop offset="50%" stop-color="#c9a25e"/>
+      <stop offset="100%" stop-color="#8c6932"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256, 256)">
+    <polygon points="0,-138 122,-68 0,2 -122,-68" fill="url(#gold)"/>
+    <polygon points="-122,-68 0,2 0,48 -122,-22" fill="#8b6b37"/>
+    <polygon points="122,-68 0,2 0,48 122,-22" fill="#5e4621"/>
+    <polygon points="0,-6 102,51 0,108 -102,51" fill="#232934" stroke="url(#gold)" stroke-width="5"/>
+    <polygon points="-102,51 0,108 0,148 -102,91" fill="#171b22"/>
+    <polygon points="102,51 0,108 0,148 102,91" fill="#0f1217"/>
+    <circle cx="0" cy="-68" r="14" fill="#11141a" opacity="0.45"/>
+  </g>
+</svg>
